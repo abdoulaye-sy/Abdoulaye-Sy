@@ -27,7 +27,7 @@ Je suis **Abdoulaye SY**, étudiant en Bachelor Cybersécurité, titulaire de de
 ## 📫 Me contacter  
 - [LinkedIn](https://www.linkedin.com/in/votre-profil)  
 - [Portfolio](lien-de-votre-portfolio)  
-- Email : [votre.email@example.com](mailto:votre.email@example.com)  
+- Email : [votre.email@example.com](mailto:diopmaster07@@gmail.com)  
 
 ## 📍 Projets épinglés  
 Voici mes projets les plus importants que vous pouvez explorer :
